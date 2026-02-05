@@ -10,6 +10,13 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-primary-orange: #F46F10;
+  --color-primary-white: #F3EEE8;
+  --color-primary-grey: #8E8A86;
+  --color-bg-primary: #F3EEE8;
+  --font-montserrat: var(--font-montserrat);
+  --font-bricolage: var(--font-bricolage);
+  --color-primary-black: #0F0F0F;
 }
 
 @media (prefers-color-scheme: dark) {
